@@ -22,7 +22,9 @@
         type="search" 
         name="search_bar" 
         required placeholder="Rechercher un contact..." 
-        />
+        hx-get="{% url 'search' %}"
+        hx-trigger="keyup"
+        hx-target="#contact-list"/>
     </label>
 </div>
 
