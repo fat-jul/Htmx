@@ -1,0 +1,14 @@
+# Base de données locale
+db.sqlite3
+
+# Secrets et configurations locales
+.env
+*.secret
+*.key
+
+# Métadonnées dossier MacOS
+.DS_Store
+.vscode
+
+# Fichiers python compilés
+__pycache__/

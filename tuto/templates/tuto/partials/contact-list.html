@@ -1,0 +1,37 @@
+<div class="overflow-x-auto">
+    {% if contacts %}
+  <table class="table table-zebra">
+    <!-- head -->
+    <thead>
+      <tr>
+        <th>Created</th>
+        <th>Name</th>
+        <th>mail</th>
+        <th>Company</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for contact in contacts%}
+      <tr>
+        <td>{{ contact.created_at | date:"d M Y"}}</td>
+        <td>{{ contact.name }}</td>
+        <td>{{ contact.email }}</td>
+        <td>{{ contact.company }}</td>
+        <td><a href="" class="btn btn-xs btn-error">Delete</a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <div role="alert" class="alert alert-vertical sm:alert-horizontal">
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" class="stroke-info h-6 w-6 shrink-0">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+  </svg>
+  <span>No contacts found.</span>
+  <div>
+    <button class="btn btn-sm btn-primary">Add New</button>
+  </div>
+</div>
+  {% endif %}
+</div>
