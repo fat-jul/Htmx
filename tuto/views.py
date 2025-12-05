@@ -11,6 +11,8 @@ def home_view(request):
     return render(request, 'tuto/index.html', context)
 
 def search_contact_view(request):
+    import time
+    time.sleep(2)
     query = request.GET.get('search_bar','')
     contacts = Contact.objects.filter(
         Q(name__icontains=query) | Q(email__icontains=query)
