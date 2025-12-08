@@ -1,0 +1,41 @@
+   <dialog id="add_contact" class="modal">
+    <div class="modal-box">
+
+        <h3 class="text-lg font-bold">Add new contact</h3>
+
+        <form method="POST" class="my-4">
+            {% csrf_token %}
+            <div class="form-control w-full">
+                <label class="label">
+                    <span class="label-text">Name</span>
+                </label>
+                {{form.name}}
+                {% if form.name.errors %}
+                <label class="label text-error ">
+                    {{ form.name.error }}
+                </label>
+                {% endif %}
+
+            </div>
+
+            <div class="form-control w-full">
+                <label class="label">
+                    <span class="label-text">Email</span>
+                </label>
+                {{form.email}}
+                {% if form.email.errors %}
+                <label class="label text-error ">
+                    {{ form.name.error }}
+                </label>
+                {% endif %}
+            </div>
+
+            <div class="modal-action">
+                <button type="button" onclick="add_contact.close()" class="btn ">Cancel</button>
+                <button type="submit" class="btn btn-primary">Add contact</button>
+            </div>
+
+        </form>
+    </div>
+
+   </dialog>

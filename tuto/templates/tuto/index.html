@@ -4,8 +4,11 @@
 <h1 class="text-4xl text-success mb-4">Contact app</h1>
 
 
-<div class="flex mb-6">
-    <label class="input flex-1 ">
+<div class="">
+<button class="btn btn-primary mb-4" onclick="add_contact.showModal()">New contact</button>
+{% include 'tuto/partials/add-contact-modal.html' %}
+
+    <label class="input w-full mb-4">
         <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
             <g
             stroke-linejoin="round"
